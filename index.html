@@ -34,7 +34,7 @@
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
 html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:var(--font-body);height:100%;overscroll-behavior-y:none;}
-body{padding-bottom:calc(72px + env(safe-area-inset-bottom));min-height:100vh;}
+body{padding-bottom:calc(140px + env(safe-area-inset-bottom));min-height:100vh;}
 h1,h2,h3{font-family:var(--font-display);font-weight:800;letter-spacing:0.01em;margin:0;text-transform:uppercase;}
 .mono{font-family:var(--font-mono);}
 button{font-family:var(--font-body);}
@@ -196,7 +196,7 @@ canvas{width:100%;display:block;}
 
   <div id="exerciseList"></div>
 
-  <button class="btn btn-steel btn-block" id="finishBtn" style="margin-top:6px;">Training abschließen</button>
+  <button class="btn btn-steel btn-block" id="finishBtn" style="margin-top:6px;margin-bottom:20px;">Training abschließen</button>
 </div>
 
 <!-- ================= KALENDER ================= -->
@@ -307,7 +307,7 @@ canvas{width:100%;display:block;}
 const PLANS = {
   A: [
     {name:"Goblet Squat", cat:"compound", sets:3, target:"8–12", rest:90},
-    {name:"Schrägbankdrücken", cat:"compound", sets:4, target:"12–15", rest:90},
+    {name:"Bankdrücken", cat:"compound", sets:4, target:"12–15", rest:90},
     {name:"Hip Thrust", cat:"compound", sets:3, target:"10–12", rest:75},
     {name:"Klimmzüge (Obergriff)", cat:"compound", sets:6, target:"max.", rest:90},
     {name:"Schulterdrücken sitzend", cat:"compound", sets:3, target:"8–12", rest:75},
